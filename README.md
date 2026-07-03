@@ -1,17 +1,20 @@
-# Hi there! 👋 I'm [Your Name]
+# Kia Ora! I am Will.
 
-I'm a [Your Profession/Title] based in [Your Location]. I love building scalable software and contributing to the open-source community!
+I'm an electrical engineering student based in Christchurch, New Zealand. I am focused on embedded and control systems development. On my profile you can find many of my past and ongoing projects generally derived from things I am interested in or extensions of projects from my coursework.
 
-### 🛠 Tech Stack
-- **Languages:** [e.g., Python, JavaScript, Rust]
-- **Frontend:** [e.g., React, Vue, HTML/CSS]
-- **Backend:** [e.g., Node.js, Django, PostgreSQL]
-- **DevOps/Tools:** [e.g., Docker, AWS, Git]
+### Things you should check out!
+- photoelectric-effect-demonstrator: A project for use in physics classrooms to aid in teaching modern physics.
+- heatpump-controller: A backpack for my legacy heatpump remote to set timers using servo motors.
+
+### 🛠 Skillz
+- **Test and Electrical Equipment:** I have a scope, logic analyser and reflow workstation I use for all my projects.
+- **Design Tools:** I primarily use KiCad but for anything mechanical I use Solidworks or Bricscad.
+- **Languages:** I am confident in: C, C++ and Python. With experience using Rust and HTML/CSS.
 
 ### 📈 GitHub Stats
-![Your GitHub Stats](https://vercel.app)
+![bitbangbill's Summary Card](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bitbangbill&theme=dark)
 
 ### 📫 Reach Out to Me
-- **Website/Blog:** [Your Portfolio Link]
-- **LinkedIn:** [Your LinkedIn URL]
-- **Email:** [Your Email Address]
+- **Website/Blog:** www.bitbangbill.dev
+- **LinkedIn:** www.linkedin.com/in/bitbangbill/
+- **Email:** wrjtomlinson@gmail.com
