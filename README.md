@@ -4,8 +4,7 @@ I'm an electrical engineering student based in Christchurch, New Zealand. I am f
 
 ### Things you should check out!
 - photoelectric-effect-demonstrator: A project for use in physics classrooms to aid in teaching modern physics.
-- heatpump-controller: A backpack for my legacy heatpump remote to set timers using servo motors.
-- curriculum-vitae: This is where you can find my CV typesetted in $\LaTeX{}$.
+- simple-bipolar-supply: A small drop in +/-5V supply module.
 
 ### 🛠 Skillz
 - **Test and Electrical Equipment:** I have a scope, logic analyser and reflow workstation I use for all my projects.
